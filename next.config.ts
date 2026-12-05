@@ -13,6 +13,11 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: '/EKRU',
+        destination: 'https://ekru-tea.sortasora000.chatgpt.site/',
+        permanent: false,
+      },
+      {
         source: '/food',
         destination: 'https://thejake-food.vercel.app/',
         permanent: false,
