@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import Image from 'next/image';
 import SectionHeader from '@/components/SectionHeader';
 import type { GalleryItem } from '@/components/GalleryGrid';
+import EkruProject from '@/components/EkruProject';
 import UnveilScreenshots from '@/components/UnveilScreenshots';
 import portfolioData from '@/data/portfolio-data.json';
 import Link from 'next/link';
@@ -79,6 +80,7 @@ export default function CodingPage() {
                 ))}
             </div>
 
+            <EkruProject standalone />
             <UnveilScreenshots standalone />
 
             {codingImages.length > 0 && (
