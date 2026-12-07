@@ -37,7 +37,7 @@ export default function CodingPage() {
     return (
         <div className="max-w-7xl mx-auto px-6 py-12">
             <SectionHeader
-                title="Coding"
+                title="GUI"
                 subtitle="Interactive web projects & experiments"
             />
 

@@ -22,7 +22,7 @@ const PAGES = [
     { slug: 'graphic-design', url: `${BASE_URL}/graphic-design-1`, title: 'Graphic Design' },
     { slug: 'animation', url: `${BASE_URL}/animation`, title: 'Animation & Video' },
     { slug: 'photography', url: `${BASE_URL}/portfolio-photography`, title: 'Photography' },
-    { slug: 'coding', url: `${BASE_URL}/coding`, title: 'Coding' },
+    { slug: 'coding', url: `${BASE_URL}/coding`, title: 'GUI' },
     { slug: 'contact', url: `${BASE_URL}/contact`, title: 'Contact' },
 ];
 

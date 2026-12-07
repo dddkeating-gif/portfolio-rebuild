@@ -12,7 +12,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: 'Jake Vallante — Portfolio',
-  description: 'Creative portfolio of Jake Vallante — Graphic Design, Animation, Photography, and Coding',
+  description: 'Creative portfolio of Jake Vallante — Graphic Design, Animation, Photography, and GUI',
   openGraph: {
     title: 'Jake Vallante — Portfolio',
     description: 'Creative portfolio of Jake Vallante',

@@ -10,7 +10,7 @@ const NAV_LINKS = [
     { href: '#graphic-design', label: 'Graphic Design' },
     { href: '#animation', label: 'Animation' },
     { href: '#photography', label: 'Photography' },
-    { href: '#coding', label: 'Coding' },
+    { href: '#coding', label: 'GUI' },
     { href: '#contact', label: 'Contact' },
 ];
 

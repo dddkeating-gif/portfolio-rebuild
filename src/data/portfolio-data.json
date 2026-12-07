@@ -1116,14 +1116,14 @@
     },
     {
       "slug": "coding",
-      "title": "Coding",
+      "title": "GUI",
       "items": [
         {
           "type": "image",
           "url": "https://o4cqibwmcvxw0rxg.public.blob.vercel-storage.com/portfolio/coding/img-001.jpg",
           "width": 1918,
           "height": 1023,
-          "alt": "Coding",
+          "alt": "GUI",
           "filename": "img-001.jpg"
         },
         {
@@ -1131,7 +1131,7 @@
           "url": "https://o4cqibwmcvxw0rxg.public.blob.vercel-storage.com/portfolio/coding/img-002.jpg",
           "width": 1918,
           "height": 1022,
-          "alt": "Coding",
+          "alt": "GUI",
           "filename": "img-002.jpg"
         },
         {
@@ -1139,7 +1139,7 @@
           "url": "https://o4cqibwmcvxw0rxg.public.blob.vercel-storage.com/portfolio/coding/img-003.jpg",
           "width": 796,
           "height": 1020,
-          "alt": "Coding",
+          "alt": "GUI",
           "filename": "img-003.jpg"
         },
         {
@@ -1147,7 +1147,7 @@
           "url": "https://o4cqibwmcvxw0rxg.public.blob.vercel-storage.com/portfolio/coding/img-004.jpg",
           "width": 1918,
           "height": 1027,
-          "alt": "Coding",
+          "alt": "GUI",
           "filename": "img-004.jpg"
         }
       ],
@@ -1156,7 +1156,7 @@
         "headings": [
           {
             "tag": "h1",
-            "text": "Coding"
+            "text": "GUI"
           }
         ],
         "paragraphs": []

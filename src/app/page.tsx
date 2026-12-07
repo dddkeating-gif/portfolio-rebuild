@@ -111,7 +111,7 @@ export default function HomePage() {
               { id: 'graphic-design', label: 'Graphic Design', icon: '✦' },
               { id: 'animation', label: 'Animation & Video', icon: '▶' },
               { id: 'photography', label: 'Photography', icon: '◉' },
-              { id: 'coding', label: 'Coding', icon: '⟨/⟩' },
+              { id: 'coding', label: 'GUI', icon: '⟨/⟩' },
             ].map((s, i) => (
               <motion.a
                 key={s.id}
@@ -269,10 +269,10 @@ export default function HomePage() {
         </section>
       )}
 
-      {/* ═══════ CODING ═══════ */}
+      {/* ═══════ GUI ═══════ */}
       <section id="coding" data-section="coding" className="scroll-anchor section-card py-24 px-6">
         <div className="max-w-7xl mx-auto">
-          <SectionHeader title="Coding" subtitle="Interactive web projects & experiments" />
+          <SectionHeader title="GUI" subtitle="Interactive web projects & experiments" />
 
           <motion.div variants={staggerContainer} initial="hidden" whileInView="visible"
             viewport={{ once: true }}
