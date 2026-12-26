@@ -13,6 +13,11 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
+        source: '/snout',
+        destination: 'https://dddkeating-gif.github.io/snout/',
+        permanent: false,
+      },
+      {
         source: '/EKRU',
         destination: 'https://ekru-tea.sortasora000.chatgpt.site/',
         permanent: false,
